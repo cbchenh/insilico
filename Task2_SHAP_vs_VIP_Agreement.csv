@@ -1,0 +1,5 @@
+"Method","SpearmanRankCorrelation","Top10Overlap","Top20Overlap"
+"GBM",0.950522648083624,0.9,0.85
+"LogReg",0.656620209059234,0.4,0.75
+"RF",0.954878048780488,0.9,0.95
+"XGBoost",0.877177700348432,0.9,0.85
